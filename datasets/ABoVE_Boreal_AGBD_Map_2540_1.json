@@ -1,0 +1,209 @@
+{
+    "type": "Collection",
+    "id": "ABoVE_Boreal_AGBD_Map_2540_1",
+    "stac_version": "1.1.0",
+    "description": "This dataset provides a spatially continuous map of aboveground biomass density (AGBD) for the North American boreal region derived from ALOS-2/PALSAR-2 L-band SAR data acquired between August and October 2023. The AGBD product was generated from 132 ALOS-2/PALSAR-2 Level 1.1 Single Look Complex (SLC) images, which were processed using the GAMMA Remote Sensing software suite to produce radiometrically terrain-corrected, geocoded HH- and HV-polarized backscatter. Processed scenes were mosaicked to create regional backscatter layers that served as the primary input for biomass estimation. Forest AGBD was estimated using a semi-empirical radar backscatter model that relates radar backscatter to forest biomass by representing the total backscatter from a vegetation canopy as the sum of canopy volume scattering, soil surface scattering, and canopy-ground (double-bounce) interactions. The model accounts for the effects of radar incidence angle and polarization through polarization-dependent calibration coefficients. These coefficients were estimated by calibrating the model against ICESat-2-derived aboveground biomass density, using soil surface parameters estimated from Soil Moisture Active Passive (SMAP) sensors and ALOS-2/PALSAR-2 backscatter. The calibrated model was then used to simulate SAR backscatter for each scene, and a lookup table-based inversion approach was applied to estimate AGBD across the entire North American boreal region. The backscatter data (maps) are also included in the dataset. The data are provided in GeoTIFF and comma-separated values (CSV) formats.",
+    "links": [
+        {
+            "rel": "license",
+            "href": "https://science.nasa.gov/earth-science/earth-science-data/data-information-policy",
+            "type": "text/html",
+            "title": "EOSDIS Data Use Policy"
+        },
+        {
+            "rel": "about",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4432921726-ORNL_CLOUD.html",
+            "type": "text/html",
+            "title": "HTML metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4432921726-ORNL_CLOUD.native",
+            "type": "application/xml",
+            "title": "Native metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4432921726-ORNL_CLOUD.echo10",
+            "type": "application/echo10+xml",
+            "title": "ECHO10 metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4432921726-ORNL_CLOUD.json",
+            "type": "application/json",
+            "title": "CMR JSON metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4432921726-ORNL_CLOUD.umm_json",
+            "type": "application/vnd.nasa.cmr.umm+json",
+            "title": "CMR UMM_JSON metadata for collection"
+        },
+        {
+            "rel": "self",
+            "href": "https://cmr.earthdata.nasa.gov/stac/ORNL_CLOUD/collections/ABoVE_Boreal_AGBD_Map_2540_1",
+            "type": "application/json"
+        },
+        {
+            "rel": "root",
+            "href": "https://cmr.earthdata.nasa.gov/stac/ALL",
+            "type": "application/json",
+            "title": "ALL STAC Catalog"
+        },
+        {
+            "rel": "items",
+            "href": "https://cmr.earthdata.nasa.gov/stac/ORNL_CLOUD/collections/ABoVE_Boreal_AGBD_Map_2540_1/items",
+            "type": "application/geo+json",
+            "title": "Collection Items"
+        }
+    ],
+    "stac_extensions": [
+        "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+    ],
+    "storage:schemes": {
+        "aws": {
+            "type": "aws-s3",
+            "platform": "https://{bucket}.s3.{region}.amazonaws.com",
+            "bucket": "ornl-cumulus-prod-protected",
+            "region": "us-west-2"
+        }
+    },
+    "title": "Aboveground Biomass Density Map over the North American Boreal Region",
+    "extent": {
+        "spatial": {
+            "bbox": [
+                [
+                    -164.001,
+                    44,
+                    -52,
+                    69.0008
+                ]
+            ]
+        },
+        "temporal": {
+            "interval": [
+                [
+                    "2023-08-01T00:00:00Z",
+                    "2023-10-25T23:59:59.999000Z"
+                ]
+            ]
+        }
+    },
+    "license": "CC0-1.0",
+    "keywords": [
+        "EARTH SCIENCE",
+        "BIOSPHERE",
+        "VEGETATION",
+        "BIOMASS",
+        "ECOSYSTEMS",
+        "TERRESTRIAL ECOSYSTEMS",
+        "FORESTS"
+    ],
+    "providers": [
+        {
+            "name": "ORNL_CLOUD",
+            "roles": [
+                "producer"
+            ]
+        },
+        {
+            "name": "NASA EOSDIS",
+            "roles": [
+                "host"
+            ]
+        }
+    ],
+    "summaries": {
+        "platform": [
+            "ALOS-2"
+        ],
+        "instruments": [
+            "PALSAR-2"
+        ]
+    },
+    "assets": {
+        "browse": {
+            "href": "https://daac.ornl.gov/ABOVE/guides/ABoVE_Boreal_AGBD_Map_Fig1.png",
+            "type": "image/jpeg",
+            "title": "Download ABoVE_Boreal_AGBD_Map_Fig1.png",
+            "roles": [
+                "browse"
+            ]
+        },
+        "thumbnail": {
+            "href": "https://daac.ornl.gov/ABOVE/guides/ABoVE_Boreal_AGBD_Map_Fig1.png",
+            "title": "Thumbnail",
+            "description": "Browse Image",
+            "roles": [
+                "thumbnail"
+            ]
+        },
+        "nasa": {
+            "href": "https://search.earthdata.nasa.gov/search/granules?p=C4432921726-ORNL_CLOUD&ac=true",
+            "title": "Direct Download [0]",
+            "description": "Earthdata Search allows users to search, discover, visualize, refine, and access NASA Earth Observation data.",
+            "roles": [
+                "data"
+            ]
+        },
+        "gov/protected/bundle/ABoVE_Boreal_AGBD_Map_2540": {
+            "href": "https://data.ornldaac.earthdata.nasa.gov/protected/bundle/ABoVE_Boreal_AGBD_Map_2540.zip",
+            "title": "Direct Download [1]",
+            "description": "Collection Bundle URL",
+            "roles": [
+                "data"
+            ]
+        },
+        "provider_metadata": {
+            "href": "https://doi.org/10.3334/ORNLDAAC/2540",
+            "title": "Provider Metadata",
+            "description": "Data set Landing Page DOI URL",
+            "roles": [
+                "metadata"
+            ]
+        },
+        "s3_ornl_cumulus_prod_protected_above_ABoVE_Boreal_AGBD_Map_data": {
+            "href": "s3://ornl-cumulus-prod-protected/above/ABoVE_Boreal_AGBD_Map/data",
+            "title": "ornl_cumulus_prod_protected_above_ABoVE_Boreal_AGBD_Map_data",
+            "storage:refs": [
+                "aws"
+            ],
+            "roles": [
+                "data"
+            ]
+        },
+        "s3_ornl_cumulus_prod_public_above_ABoVE_Boreal_AGBD_Map": {
+            "href": "s3://ornl-cumulus-prod-public/above/ABoVE_Boreal_AGBD_Map",
+            "title": "ornl_cumulus_prod_public_above_ABoVE_Boreal_AGBD_Map",
+            "storage:refs": [
+                "aws"
+            ],
+            "roles": [
+                "data"
+            ]
+        },
+        "s3_credentials": {
+            "href": "https://data.ornldaac.earthdata.nasa.gov/s3credentials",
+            "title": "S3 credentials API endpoint",
+            "roles": [
+                "metadata"
+            ]
+        },
+        "s3_credentials_documentation": {
+            "href": "https://data.ornldaac.earthdata.nasa.gov/s3credentialsREADME",
+            "title": "S3 credentials API endpoint documentation",
+            "roles": [
+                "metadata"
+            ]
+        },
+        "metadata": {
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4432921726-ORNL_CLOUD.xml",
+            "type": "application/xml",
+            "title": "CMR XML metadata for C4432921726-ORNL_CLOUD",
+            "roles": [
+                "metadata"
+            ]
+        }
+    }
+}

@@ -1,0 +1,198 @@
+{
+    "type": "Collection",
+    "id": "SHIFT_acoustic_data_sedgwick_2537_1",
+    "stac_version": "1.1.0",
+    "description": "This dataset holds in situ sound recordings from sites in the UC Santa Barbara's Natural Reserve System Sedgwick Reserve, California from March to June in 2022 and 2025. The recordings were collected to coincide with NASA's Surface Biology and Geology High Frequency Time Series (SHIFT) AVIRIS-NG flights in 2022 and after the July-August 2024 Lake fire. AudioMoth recorders were deployed at sites for 19 to 88 days of data collection (median = 50), and active observation periods ranged from 4 to 10 days (median = 7 days). Recorders were programmed to record 1 min of every 10, thus providing temporal sampling through day and night. Each recording was saved in a waveform audio file format with 16-bit digitization depth and a 48 kHz sampling rate. The recordings contain a wide range of environmental sounds such as biophony (e.g., birds, frogs, insects), anthropophony (e.g., automobiles, airplanes) and geophony (e.g., wind, rain). Sampling locations were randomly placed in strata defined by vegetation types, structural diversity, and distance to roads. There were 30 sample sites with 28 surveys in 2022 and 28 surveys in 2025, with 26 sites surveyed in both years. The primary goal of the SHIFT campaign was to collect a repeated, dense time series of visible to shortwave infrared (VSWIR) spectroscopy data with airborne imagers. All sites were located within SHIFT AVIRIS-NG image acquisitions in 2022. The audio recordings are provided in a waveform audio file format (WAV). The dataset includes site information in comma-separated values (CSV) format and JPEG photographs of field sites.",
+    "links": [
+        {
+            "rel": "license",
+            "href": "https://science.nasa.gov/earth-science/earth-science-data/data-information-policy",
+            "type": "text/html",
+            "title": "EOSDIS Data Use Policy"
+        },
+        {
+            "rel": "about",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4433086155-ORNL_CLOUD.html",
+            "type": "text/html",
+            "title": "HTML metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4433086155-ORNL_CLOUD.native",
+            "type": "application/xml",
+            "title": "Native metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4433086155-ORNL_CLOUD.echo10",
+            "type": "application/echo10+xml",
+            "title": "ECHO10 metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4433086155-ORNL_CLOUD.json",
+            "type": "application/json",
+            "title": "CMR JSON metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4433086155-ORNL_CLOUD.umm_json",
+            "type": "application/vnd.nasa.cmr.umm+json",
+            "title": "CMR UMM_JSON metadata for collection"
+        },
+        {
+            "rel": "self",
+            "href": "https://cmr.earthdata.nasa.gov/stac/ORNL_CLOUD/collections/SHIFT_acoustic_data_sedgwick_2537_1",
+            "type": "application/json"
+        },
+        {
+            "rel": "root",
+            "href": "https://cmr.earthdata.nasa.gov/stac/ORNL_CLOUD",
+            "type": "application/json",
+            "title": "ORNL_CLOUD STAC Catalog"
+        },
+        {
+            "rel": "items",
+            "href": "https://cmr.earthdata.nasa.gov/stac/ORNL_CLOUD/collections/SHIFT_acoustic_data_sedgwick_2537_1/items",
+            "type": "application/geo+json",
+            "title": "Collection Items"
+        }
+    ],
+    "stac_extensions": [
+        "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+    ],
+    "storage:schemes": {
+        "aws": {
+            "type": "aws-s3",
+            "platform": "https://{bucket}.s3.{region}.amazonaws.com",
+            "bucket": "ornl-cumulus-prod-protected",
+            "region": "us-west-2"
+        }
+    },
+    "title": "SHIFT: Acoustic Recordings, Sedgwick Reserve, California, 2022 and 2025",
+    "extent": {
+        "spatial": {
+            "bbox": [
+                [
+                    -120.065,
+                    34.6814,
+                    -120.026,
+                    34.7405
+                ]
+            ]
+        },
+        "temporal": {
+            "interval": [
+                [
+                    "2022-03-12T00:00:00Z",
+                    "2025-06-13T23:59:59.999000Z"
+                ]
+            ]
+        }
+    },
+    "license": "CC0-1.0",
+    "keywords": [
+        "EARTH SCIENCE",
+        "BIOSPHERE",
+        "ECOLOGICAL DYNAMICS",
+        "COMMUNITY DYNAMICS"
+    ],
+    "providers": [
+        {
+            "name": "ORNL_CLOUD",
+            "roles": [
+                "producer"
+            ]
+        },
+        {
+            "name": "NASA EOSDIS",
+            "roles": [
+                "host"
+            ]
+        }
+    ],
+    "summaries": {
+        "platform": [
+            "Data Collections"
+        ],
+        "instruments": [
+            "Passive Acoustic Recorder"
+        ]
+    },
+    "assets": {
+        "browse": {
+            "href": "https://daac.ornl.gov/SHIFT/guides/SHIFT_acoustic_data_sedgwick_Fig1.png",
+            "type": "image/jpeg",
+            "title": "Download SHIFT_acoustic_data_sedgwick_Fig1.png",
+            "roles": [
+                "browse"
+            ]
+        },
+        "thumbnail": {
+            "href": "https://daac.ornl.gov/SHIFT/guides/SHIFT_acoustic_data_sedgwick_Fig1.png",
+            "title": "Thumbnail",
+            "description": "Browse Image",
+            "roles": [
+                "thumbnail"
+            ]
+        },
+        "nasa": {
+            "href": "https://search.earthdata.nasa.gov/search/granules?p=C4433086155-ORNL_CLOUD&ac=true",
+            "title": "Direct Download",
+            "description": "Earthdata Search allows users to search, discover, visualize, refine, and access NASA Earth Observation data.",
+            "roles": [
+                "data"
+            ]
+        },
+        "provider_metadata": {
+            "href": "https://doi.org/10.3334/ORNLDAAC/2537",
+            "title": "Provider Metadata",
+            "description": "Data set Landing Page DOI URL",
+            "roles": [
+                "metadata"
+            ]
+        },
+        "s3_ornl_cumulus_prod_protected_shift_SHIFT_acoustic_data_sedgwick_data": {
+            "href": "s3://ornl-cumulus-prod-protected/shift/SHIFT_acoustic_data_sedgwick/data",
+            "title": "ornl_cumulus_prod_protected_shift_SHIFT_acoustic_data_sedgwick_data",
+            "storage:refs": [
+                "aws"
+            ],
+            "roles": [
+                "data"
+            ]
+        },
+        "s3_ornl_cumulus_prod_public_shift_SHIFT_acoustic_data_sedgwick": {
+            "href": "s3://ornl-cumulus-prod-public/shift/SHIFT_acoustic_data_sedgwick",
+            "title": "ornl_cumulus_prod_public_shift_SHIFT_acoustic_data_sedgwick",
+            "storage:refs": [
+                "aws"
+            ],
+            "roles": [
+                "data"
+            ]
+        },
+        "s3_credentials": {
+            "href": "https://data.ornldaac.earthdata.nasa.gov/s3credentials",
+            "title": "S3 credentials API endpoint",
+            "roles": [
+                "metadata"
+            ]
+        },
+        "s3_credentials_documentation": {
+            "href": "https://data.ornldaac.earthdata.nasa.gov/s3credentialsREADME",
+            "title": "S3 credentials API endpoint documentation",
+            "roles": [
+                "metadata"
+            ]
+        },
+        "metadata": {
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4433086155-ORNL_CLOUD.xml",
+            "type": "application/xml",
+            "title": "CMR XML metadata for C4433086155-ORNL_CLOUD",
+            "roles": [
+                "metadata"
+            ]
+        }
+    }
+}

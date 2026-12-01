@@ -1,0 +1,210 @@
+{
+    "type": "Collection",
+    "id": "GEDI_L3B_ICESat2_Canopy_Height_2534_1",
+    "stac_version": "1.1.0",
+    "description": "This dataset provides global gridded estimates of mean canopy height and associated standard error of the mean derived by integrating observations from NASA's Global Ecosystem Dynamics Investigation (GEDI) and Ice, Cloud, and land Elevation Satellite-2 (ICESat-2) missions. The canopy height mapping framework is based on the hybrid inference approach that was developed for GEDI Level-4B aboveground biomass, but replacing the estimator for model variance with an estimate of measurement error variance. The product is generated from GEDI L2A Version 2 and ICESat-2 ATL08 Version 6 observations acquired from April 2019 through March 2023, and includes gridded datasets for four scenarios: 1) GEDI-only; 2) ICESat-2-only; 3) a fusion of GEDI and ICESat-2 observations in the hybrid estimator; and 4) a composite of the GEDI and ICESat-2 grids. GEDI and ICESat-2 are spaceborne lidar missions that measure vegetation vertical structure. By combining these complementary observations, the mapping approach leverages ICESat-2's near-global sampling to improve spatial coverage in areas with limited or no GEDI observations, while benefiting from GEDI's greater canopy penetration and height measurement performance in tropical, subtropical and temperate forests. The data are provided in cloud-optimized GeoTIFF format.",
+    "links": [
+        {
+            "rel": "license",
+            "href": "https://science.nasa.gov/earth-science/earth-science-data/data-information-policy",
+            "type": "text/html",
+            "title": "EOSDIS Data Use Policy"
+        },
+        {
+            "rel": "about",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4432968048-ORNL_CLOUD.html",
+            "type": "text/html",
+            "title": "HTML metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4432968048-ORNL_CLOUD.native",
+            "type": "application/xml",
+            "title": "Native metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4432968048-ORNL_CLOUD.echo10",
+            "type": "application/echo10+xml",
+            "title": "ECHO10 metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4432968048-ORNL_CLOUD.json",
+            "type": "application/json",
+            "title": "CMR JSON metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4432968048-ORNL_CLOUD.umm_json",
+            "type": "application/vnd.nasa.cmr.umm+json",
+            "title": "CMR UMM_JSON metadata for collection"
+        },
+        {
+            "rel": "self",
+            "href": "https://cmr.earthdata.nasa.gov/stac/ORNL_CLOUD/collections/GEDI_L3B_ICESat2_Canopy_Height_2534_1",
+            "type": "application/json"
+        },
+        {
+            "rel": "root",
+            "href": "https://cmr.earthdata.nasa.gov/stac/ORNL_CLOUD",
+            "type": "application/json",
+            "title": "ORNL_CLOUD STAC Catalog"
+        },
+        {
+            "rel": "items",
+            "href": "https://cmr.earthdata.nasa.gov/stac/ORNL_CLOUD/collections/GEDI_L3B_ICESat2_Canopy_Height_2534_1/items",
+            "type": "application/geo+json",
+            "title": "Collection Items"
+        }
+    ],
+    "stac_extensions": [
+        "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+    ],
+    "storage:schemes": {
+        "aws": {
+            "type": "aws-s3",
+            "platform": "https://{bucket}.s3.{region}.amazonaws.com",
+            "bucket": "ornl-cumulus-prod-protected",
+            "region": "us-west-2"
+        }
+    },
+    "title": "GEDI L3B Gridded GEDI and ICESat-2 Canopy Height and Uncertainty, Version 2",
+    "extent": {
+        "spatial": {
+            "bbox": [
+                [
+                    -180,
+                    -86,
+                    180,
+                    86
+                ]
+            ]
+        },
+        "temporal": {
+            "interval": [
+                [
+                    "2019-04-18T00:00:00Z",
+                    "2023-03-22T23:59:59.999000Z"
+                ]
+            ]
+        }
+    },
+    "license": "CC0-1.0",
+    "keywords": [
+        "EARTH SCIENCE",
+        "BIOSPHERE",
+        "VEGETATION",
+        "CANOPY CHARACTERISTICS",
+        "VEGETATION HEIGHT",
+        "CANOPY STRUCTURE"
+    ],
+    "providers": [
+        {
+            "name": "ORNL_CLOUD",
+            "roles": [
+                "producer"
+            ]
+        },
+        {
+            "name": "NASA EOSDIS",
+            "roles": [
+                "host"
+            ]
+        }
+    ],
+    "summaries": {
+        "platform": [
+            "ICESat-2",
+            "ISS"
+        ],
+        "instruments": [
+            "ATLAS",
+            "GEDI"
+        ]
+    },
+    "assets": {
+        "browse": {
+            "href": "https://daac.ornl.gov/GEDI/guides/GEDI_L3B_ICESat2_Canopy_Height_Fig1.png",
+            "type": "image/jpeg",
+            "title": "Download GEDI_L3B_ICESat2_Canopy_Height_Fig1.png",
+            "roles": [
+                "browse"
+            ]
+        },
+        "thumbnail": {
+            "href": "https://daac.ornl.gov/GEDI/guides/GEDI_L3B_ICESat2_Canopy_Height_Fig1.png",
+            "title": "Thumbnail",
+            "description": "Browse Image",
+            "roles": [
+                "thumbnail"
+            ]
+        },
+        "nasa": {
+            "href": "https://search.earthdata.nasa.gov/search/granules?p=C4432968048-ORNL_CLOUD&ac=true",
+            "title": "Direct Download [0]",
+            "description": "Earthdata Search allows users to search, discover, visualize, refine, and access NASA Earth Observation data.",
+            "roles": [
+                "data"
+            ]
+        },
+        "gov/protected/bundle/GEDI_L3B_ICESat2_Canopy_Height_2534": {
+            "href": "https://data.ornldaac.earthdata.nasa.gov/protected/bundle/GEDI_L3B_ICESat2_Canopy_Height_2534.zip",
+            "title": "Direct Download [1]",
+            "description": "Collection Bundle URL",
+            "roles": [
+                "data"
+            ]
+        },
+        "provider_metadata": {
+            "href": "https://doi.org/10.3334/ORNLDAAC/2534",
+            "title": "Provider Metadata",
+            "description": "Data set Landing Page DOI URL",
+            "roles": [
+                "metadata"
+            ]
+        },
+        "s3_ornl_cumulus_prod_protected_gedi_GEDI_L3B_ICESat2_Canopy_Height_data": {
+            "href": "s3://ornl-cumulus-prod-protected/gedi/GEDI_L3B_ICESat2_Canopy_Height/data",
+            "title": "ornl_cumulus_prod_protected_gedi_GEDI_L3B_ICESat2_Canopy_Height_data",
+            "storage:refs": [
+                "aws"
+            ],
+            "roles": [
+                "data"
+            ]
+        },
+        "s3_ornl_cumulus_prod_public_gedi_GEDI_L3B_ICESat2_Canopy_Height": {
+            "href": "s3://ornl-cumulus-prod-public/gedi/GEDI_L3B_ICESat2_Canopy_Height",
+            "title": "ornl_cumulus_prod_public_gedi_GEDI_L3B_ICESat2_Canopy_Height",
+            "storage:refs": [
+                "aws"
+            ],
+            "roles": [
+                "data"
+            ]
+        },
+        "s3_credentials": {
+            "href": "https://data.ornldaac.earthdata.nasa.gov/s3credentials",
+            "title": "S3 credentials API endpoint",
+            "roles": [
+                "metadata"
+            ]
+        },
+        "s3_credentials_documentation": {
+            "href": "https://data.ornldaac.earthdata.nasa.gov/s3credentialsREADME",
+            "title": "S3 credentials API endpoint documentation",
+            "roles": [
+                "metadata"
+            ]
+        },
+        "metadata": {
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4432968048-ORNL_CLOUD.xml",
+            "type": "application/xml",
+            "title": "CMR XML metadata for C4432968048-ORNL_CLOUD",
+            "roles": [
+                "metadata"
+            ]
+        }
+    }
+}
