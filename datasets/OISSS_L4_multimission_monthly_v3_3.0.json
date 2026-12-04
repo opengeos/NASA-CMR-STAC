@@ -1,0 +1,204 @@
+{
+    "type": "Collection",
+    "id": "OISSS_L4_multimission_monthly_v3_3.0",
+    "stac_version": "1.1.0",
+    "description": "The sea surface salinity optimum interpolation (OISSS) analysis integrates observations from NASA\u2019s Aquarius/SAC-D, Soil Moisture Active-Passive (SMAP) and the European Space Agency\u2019s Soil Moisture and Ocean Salinity (SMOS) satellite missions to produce a continuous and consistent, multi-satellite record of sea surface salinity (SSS).\n\nThis is a Level 4 product on a 0.25-degree spatial grid with monthly temporal resolution. It is generated as the monthly mean of the daily Level 4 OISSS dataset. The product also includes monthly climatological mean and monthly SSS anomaly fields. The product covers the period from September 2011 to present.\n\nThe OISSS dataset is produced by the Earth and Space Research (ESR), Seattle, WA in collaboration with the International Pacific Research Center (IPRC) of the University of Hawaii at Manoa and Remote Sensing Systems (RSS), Santa Rosa, California. More details can be found in the user's guide.",
+    "links": [
+        {
+            "rel": "license",
+            "href": "https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-use-guidance",
+            "type": "text/html",
+            "title": "EOSDIS Data Use Policy"
+        },
+        {
+            "rel": "about",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4265541059-POCLOUD.html",
+            "type": "text/html",
+            "title": "HTML metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4265541059-POCLOUD.native",
+            "type": "application/xml",
+            "title": "Native metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4265541059-POCLOUD.echo10",
+            "type": "application/echo10+xml",
+            "title": "ECHO10 metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4265541059-POCLOUD.json",
+            "type": "application/json",
+            "title": "CMR JSON metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4265541059-POCLOUD.umm_json",
+            "type": "application/vnd.nasa.cmr.umm+json",
+            "title": "CMR UMM_JSON metadata for collection"
+        },
+        {
+            "rel": "self",
+            "href": "https://cmr.earthdata.nasa.gov/stac/POCLOUD/collections/OISSS_L4_multimission_monthly_v3_3.0",
+            "type": "application/json"
+        },
+        {
+            "rel": "root",
+            "href": "https://cmr.earthdata.nasa.gov/stac/POCLOUD",
+            "type": "application/json",
+            "title": "POCLOUD STAC Catalog"
+        },
+        {
+            "rel": "items",
+            "href": "https://cmr.earthdata.nasa.gov/stac/POCLOUD/collections/OISSS_L4_multimission_monthly_v3_3.0/items",
+            "type": "application/geo+json",
+            "title": "Collection Items"
+        }
+    ],
+    "stac_extensions": [
+        "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+    ],
+    "storage:schemes": {
+        "aws": {
+            "type": "aws-s3",
+            "platform": "https://{bucket}.s3.{region}.amazonaws.com",
+            "bucket": "podaac-ops-cumulus-protected",
+            "region": "us-west-2"
+        }
+    },
+    "title": "Multi-Mission Optimally Interpolated Sea Surface Salinity (OISSS) Global Monthly, Version 3",
+    "extent": {
+        "spatial": {
+            "bbox": [
+                [
+                    -180,
+                    -90,
+                    180,
+                    90
+                ]
+            ]
+        },
+        "temporal": {
+            "interval": [
+                [
+                    "2011-09-01T00:00:00Z",
+                    null
+                ]
+            ]
+        }
+    },
+    "license": "CC0-1.0",
+    "keywords": [
+        "EARTH SCIENCE",
+        "OCEANS",
+        "SALINITY/DENSITY",
+        "SALINITY",
+        "OCEAN SALINITY",
+        "OCEAN SURFACE SALINITY"
+    ],
+    "providers": [
+        {
+            "name": "POCLOUD",
+            "roles": [
+                "producer"
+            ]
+        },
+        {
+            "name": "NASA EOSDIS",
+            "roles": [
+                "host"
+            ]
+        }
+    ],
+    "summaries": {
+        "platform": [
+            "SMAP",
+            "SAC-D",
+            "SMOS"
+        ],
+        "instruments": [
+            "SMAP L-BAND RADIOMETER",
+            "AQUARIUS_SCATTEROMETER",
+            "SMAP L-BAND RADIOMETER"
+        ]
+    },
+    "assets": {
+        "browse": {
+            "href": "https://podaac.jpl.nasa.gov/Podaac/thumbnails/OISSS_L4_multimission_monthly_v2.jpg",
+            "type": "image/jpeg",
+            "title": "Download OISSS_L4_multimission_monthly_v2.jpg",
+            "roles": [
+                "browse"
+            ]
+        },
+        "thumbnail": {
+            "href": "https://podaac.jpl.nasa.gov/Podaac/thumbnails/OISSS_L4_multimission_monthly_v2.jpg",
+            "title": "Thumbnail",
+            "description": "Thumbnail",
+            "roles": [
+                "thumbnail"
+            ]
+        },
+        "nasa": {
+            "href": "https://cmr.earthdata.nasa.gov/virtual-directory/collections/C4265541059-POCLOUD",
+            "title": "Direct Download [1]",
+            "description": "HTTPS endpoint for data browse and download",
+            "roles": [
+                "data"
+            ]
+        },
+        "https://github": {
+            "href": "https://github.com/podaac/data-subscriber",
+            "title": "Direct Download [2]",
+            "description": "This dataset can be downloaded using the podaac-data-subscriber (the recommended tool for bulk downloading PO.DAAC data). It is a Python package for downloading one or many files using the command line interface. The URL redirects to the data-subscriber home page with instructions for utilizing the tool.",
+            "roles": [
+                "data"
+            ]
+        },
+        "s3_podaac_ops_cumulus_protected_OISSS_L4_multimission_monthly_v3_": {
+            "href": "s3://podaac-ops-cumulus-protected/OISSS_L4_multimission_monthly_v3/",
+            "title": "podaac_ops_cumulus_protected_OISSS_L4_multimission_monthly_v3_",
+            "storage:refs": [
+                "aws"
+            ],
+            "roles": [
+                "data"
+            ]
+        },
+        "s3_podaac_ops_cumulus_public_OISSS_L4_multimission_monthly_v3_": {
+            "href": "s3://podaac-ops-cumulus-public/OISSS_L4_multimission_monthly_v3/",
+            "title": "podaac_ops_cumulus_public_OISSS_L4_multimission_monthly_v3_",
+            "storage:refs": [
+                "aws"
+            ],
+            "roles": [
+                "data"
+            ]
+        },
+        "s3_credentials": {
+            "href": "https://archive.podaac.earthdata.nasa.gov/s3credentials",
+            "title": "S3 credentials API endpoint",
+            "roles": [
+                "metadata"
+            ]
+        },
+        "s3_credentials_documentation": {
+            "href": "https://archive.podaac.earthdata.nasa.gov/s3credentialsREADME",
+            "title": "S3 credentials API endpoint documentation",
+            "roles": [
+                "metadata"
+            ]
+        },
+        "metadata": {
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4265541059-POCLOUD.xml",
+            "type": "application/xml",
+            "title": "CMR XML metadata for C4265541059-POCLOUD",
+            "roles": [
+                "metadata"
+            ]
+        }
+    }
+}
