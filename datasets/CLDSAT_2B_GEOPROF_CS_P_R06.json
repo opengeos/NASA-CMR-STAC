@@ -1,0 +1,153 @@
+{
+    "type": "Collection",
+    "id": "CLDSAT_2B_GEOPROF_CS_P_R06",
+    "stac_version": "1.1.0",
+    "description": "The purpose of the CloudSat Geometric Profile (GeoProf) product is to identify those levels in the vertical column sampled by CloudSat that contain significant radar echo from hydrometeors (rather than noise or radar clutter). This is called the Cloud Mask. The product also provides an estimate of the radar reflectivity factor. The satellite altitude varies over the orbit and the data are aligned in the vertical such that mean-sea-level is in a fixed vertical position. Also included in the GEOPROF product is an estimate for the loss in reflectivity due to gaseous absorption (which depends on the water vapor predicted by ECMWF), the MODIS cloud fraction (from MYD35) associated with the radar footprint (field of view) at the surface, and several other flags that measure the homogeneity of the MODIS data, and quality of the CloudSat data.\n\nTwo companion products, 2B-GEOPROF-CS and 2B-GEOPROF-CV, are made with the same algorithm and have the same file structure and variables as 2B-GEOPROF. The sensitivity of the CloudSat radar declined over the mission, so clouds that were barely detectable early in the mission go undetected later on. In the Constant Sensitivity product (2B-GEOPROF-CS), random Gaussian noise is added to the calibrated radar signal. This holds the minimum detectable signal at a fixed value near -25 dBZe for the whole record, and the cloud mask is then computed from the noise-enhanced data. As a result, the radar reflectivity factor in 2B-GEOPROF-CS includes the added noise, and the noise-floor fields (sem_NoiseFloor and sem_NoiseFloorVar) are given in reflectivity units rather than watts. 2B-GEOPROF-CS covers 2006 through 2020 (before Epoch E10). It stops there for two reasons: changes in pointing late in the mission cause differences that adjusting the sensitivity cannot remove, and the sensitivity drops sharply after 2020. Users are strongly encouraged to use 2B-GEOPROF-CS for studies of trends or of annual and longer-term variability. It should also be used for any comparison of data from the early mission (E03\u2013E04) with data from later epochs (E05 onward), and such comparisons should use only daylight-only operations (DO-Op) data.\n\nThe fixed sensitivity of 2B-GEOPROF-CS is set relative to the radar calibration. That calibration is derived from the radar backscatter of the ocean surface, and its uncertainty is estimated to be less than about 0.5 dB (Tanelli et al., 2008). The Constant Sensitivity with Calibration Variations product (2B-GEOPROF-CV) is a second version of 2B-GEOPROF-CS in which the calibration was deliberately shifted away from its best estimate. Comparing the results of a study from 2B-GEOPROF-CS with those from 2B-GEOPROF-CV shows how much the calibration uncertainty matters for that study. 2B-GEOPROF-CV covers the same period as 2B-GEOPROF-CS.\n\nDetails on the GEOPROF algorithm and structure of the NetCDF output files can be found in Marchand et al. (2008) and the Level 2 GEOPROF Product Process Description and Interface Control Document, respectively.",
+    "links": [
+        {
+            "rel": "license",
+            "href": "https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-use-guidance",
+            "type": "text/html",
+            "title": "EOSDIS Data Use Policy"
+        },
+        {
+            "rel": "about",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4155294278-GES_DISC.html",
+            "type": "text/html",
+            "title": "HTML metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4155294278-GES_DISC.native",
+            "type": "application/xml",
+            "title": "Native metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4155294278-GES_DISC.echo10",
+            "type": "application/echo10+xml",
+            "title": "ECHO10 metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4155294278-GES_DISC.json",
+            "type": "application/json",
+            "title": "CMR JSON metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4155294278-GES_DISC.umm_json",
+            "type": "application/vnd.nasa.cmr.umm+json",
+            "title": "CMR UMM_JSON metadata for collection"
+        },
+        {
+            "rel": "self",
+            "href": "https://cmr.earthdata.nasa.gov/stac/GES_DISC/collections/CLDSAT_2B_GEOPROF_CS_P_R06",
+            "type": "application/json"
+        },
+        {
+            "rel": "root",
+            "href": "https://cmr.earthdata.nasa.gov/stac/GES_DISC",
+            "type": "application/json",
+            "title": "GES_DISC STAC Catalog"
+        },
+        {
+            "rel": "items",
+            "href": "https://cmr.earthdata.nasa.gov/stac/GES_DISC/collections/CLDSAT_2B_GEOPROF_CS_P_R06/items",
+            "type": "application/geo+json",
+            "title": "Collection Items"
+        }
+    ],
+    "title": "CloudSat L2B Radar Reflectivity and Cloud Mask, Constant Sensitivity Version P_R06",
+    "extent": {
+        "spatial": {
+            "bbox": [
+                [
+                    -180,
+                    -90,
+                    180,
+                    90
+                ]
+            ]
+        },
+        "temporal": {
+            "interval": [
+                [
+                    "2006-06-02T00:00:00Z",
+                    "2023-12-20T23:59:59.999000Z"
+                ]
+            ]
+        }
+    },
+    "license": "CC0-1.0",
+    "keywords": [
+        "EARTH SCIENCE",
+        "ATMOSPHERE",
+        "CLOUDS",
+        "CLOUD RADIATIVE TRANSFER",
+        "SCATTERING"
+    ],
+    "providers": [
+        {
+            "name": "GES_DISC",
+            "roles": [
+                "producer"
+            ]
+        },
+        {
+            "name": "NASA EOSDIS",
+            "roles": [
+                "host"
+            ]
+        }
+    ],
+    "summaries": {
+        "platform": [
+            "CloudSat"
+        ],
+        "instruments": [
+            "CloudSat-CPR"
+        ]
+    },
+    "assets": {
+        "browse": {
+            "href": "https://docserver.gesdisc.eosdis.nasa.gov/public/project/CloudSat/images/CloudSat_mission_logo.gif",
+            "type": "image/jpeg",
+            "title": "Download CloudSat_mission_logo.gif",
+            "roles": [
+                "browse"
+            ]
+        },
+        "thumbnail": {
+            "href": "https://docserver.gesdisc.eosdis.nasa.gov/public/project/CloudSat/images/CloudSat_mission_logo.gif",
+            "title": "Thumbnail",
+            "roles": [
+                "thumbnail"
+            ]
+        },
+        "nasa": {
+            "href": "https://www.earthdata.nasa.gov/data/tools/data-access-tool",
+            "title": "Direct Download [2]",
+            "description": "Web-based interface to subset data.",
+            "roles": [
+                "data"
+            ]
+        },
+        "provider_metadata": {
+            "href": "https://www.earthdata.nasa.gov/data/catalog/ges-disc-cldsat-2b-geoprof-cs-p-r06",
+            "title": "Provider Metadata",
+            "description": "Access the dataset landing page from the Earthdata website.",
+            "roles": [
+                "metadata"
+            ]
+        },
+        "metadata": {
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4155294278-GES_DISC.xml",
+            "type": "application/xml",
+            "title": "CMR XML metadata for C4155294278-GES_DISC",
+            "roles": [
+                "metadata"
+            ]
+        }
+    }
+}

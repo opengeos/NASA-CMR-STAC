@@ -1,0 +1,153 @@
+{
+    "type": "Collection",
+    "id": "CLDSAT_ECMWF_AUX_P_R06",
+    "stac_version": "1.1.0",
+    "description": "The CloudSat Atmospheric State Variables product (ECMWF-AUX) contains atmospheric state variables from the European Centre for Medium-Range Weather Forecasts (ECMWF), interpolated to the time and location of each CloudSat Cloud Profiling Radar (CPR) profile. Pressure, temperature, specific humidity, ozone mass mixing ratio, and the eastward and northward wind components are given as profiles on the 125 CPR height bins. The bins are about 240 m apart, and mean sea level is always in the same bin. Surface pressure, skin temperature, 2-meter temperature, sea surface temperature, and the 10-meter wind components are given once for each profile. ECMWF-AUX is an intermediate product. It supplies the temperature, humidity, and other atmospheric state information used by many CloudSat algorithms, including 2B-GEOPROF, 2B-CLDCLASS, 2B-CLDCLASS-LIDAR, 2B-CWC-RVOD, 2C-ICE, 2C-PRECIP-COLUMN, 2C-RAIN-PROFILE, 2C-SNOW-PROFILE, and 2B-FLXHR-LIDAR.\n\nThe ECMWF data come from the high-resolution model (HRES) of the ECMWF Integrated Forecasting System. They are delivered every three hours on a global 0.5-degree latitude-longitude grid: analyses at 00, 06, 12, and 18 UTC, and short-range forecasts valid at 03, 09, 15, and 21 UTC. Profiles are delivered on 60 of the model's levels, 42 of which lie below 25 km, the top of the CloudSat profile. Because this is the operational forecast system, the model changed during the mission. Its native grid spacing went from about 25 km to about 16 km in January 2010 and to about 9 km in March 2016. Its number of levels went from 91 to 137 in June 2013.\n\nSome CPR bins lie below the lowest model level at a grid point. There the ECMWF data are extrapolated downward:\n\n   \u2022 temperature increases at 6.5 K/km\n   \u2022 pressure follows the hypsometric equation\n   \u2022 specific humidity, ozone, and winds keep their values from the lowest level\n\nAn extrapolation flag marks each bin that is below ground or that used extrapolated data from any of the four surrounding grid points. ECMWF has no sea surface temperature over land, so this field is missing near coastlines and should not be used there. See the ECMWF-AUX Auxiliary Data Product Process Description and Interface Control Document for more information.",
+    "links": [
+        {
+            "rel": "license",
+            "href": "https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-use-guidance",
+            "type": "text/html",
+            "title": "EOSDIS Data Use Policy"
+        },
+        {
+            "rel": "about",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4155290799-GES_DISC.html",
+            "type": "text/html",
+            "title": "HTML metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4155290799-GES_DISC.native",
+            "type": "application/xml",
+            "title": "Native metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4155290799-GES_DISC.echo10",
+            "type": "application/echo10+xml",
+            "title": "ECHO10 metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4155290799-GES_DISC.json",
+            "type": "application/json",
+            "title": "CMR JSON metadata for collection"
+        },
+        {
+            "rel": "via",
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4155290799-GES_DISC.umm_json",
+            "type": "application/vnd.nasa.cmr.umm+json",
+            "title": "CMR UMM_JSON metadata for collection"
+        },
+        {
+            "rel": "self",
+            "href": "https://cmr.earthdata.nasa.gov/stac/GES_DISC/collections/CLDSAT_ECMWF_AUX_P_R06",
+            "type": "application/json"
+        },
+        {
+            "rel": "root",
+            "href": "https://cmr.earthdata.nasa.gov/stac/GES_DISC",
+            "type": "application/json",
+            "title": "GES_DISC STAC Catalog"
+        },
+        {
+            "rel": "items",
+            "href": "https://cmr.earthdata.nasa.gov/stac/GES_DISC/collections/CLDSAT_ECMWF_AUX_P_R06/items",
+            "type": "application/geo+json",
+            "title": "Collection Items"
+        }
+    ],
+    "title": "CloudSat Auxiliary Atmospheric State Variables Version P_R06",
+    "extent": {
+        "spatial": {
+            "bbox": [
+                [
+                    -180,
+                    -90,
+                    180,
+                    90
+                ]
+            ]
+        },
+        "temporal": {
+            "interval": [
+                [
+                    "2006-06-02T00:00:00Z",
+                    "2023-12-20T23:59:59.999000Z"
+                ]
+            ]
+        }
+    },
+    "license": "CC0-1.0",
+    "keywords": [
+        "EARTH SCIENCE",
+        "ATMOSPHERE",
+        "CLOUDS",
+        "CLOUD RADIATIVE TRANSFER",
+        "SCATTERING"
+    ],
+    "providers": [
+        {
+            "name": "GES_DISC",
+            "roles": [
+                "producer"
+            ]
+        },
+        {
+            "name": "NASA EOSDIS",
+            "roles": [
+                "host"
+            ]
+        }
+    ],
+    "summaries": {
+        "platform": [
+            "CloudSat"
+        ],
+        "instruments": [
+            "CloudSat-CPR"
+        ]
+    },
+    "assets": {
+        "browse": {
+            "href": "https://docserver.gesdisc.eosdis.nasa.gov/public/project/CloudSat/images/CloudSat_mission_logo.gif",
+            "type": "image/jpeg",
+            "title": "Download CloudSat_mission_logo.gif",
+            "roles": [
+                "browse"
+            ]
+        },
+        "thumbnail": {
+            "href": "https://docserver.gesdisc.eosdis.nasa.gov/public/project/CloudSat/images/CloudSat_mission_logo.gif",
+            "title": "Thumbnail",
+            "roles": [
+                "thumbnail"
+            ]
+        },
+        "nasa": {
+            "href": "https://www.earthdata.nasa.gov/data/tools/data-access-tool",
+            "title": "Direct Download [2]",
+            "description": "Web-based interface to subset data.",
+            "roles": [
+                "data"
+            ]
+        },
+        "provider_metadata": {
+            "href": "https://www.earthdata.nasa.gov/data/catalog/ges-disc-cldsat-ecmwf-aux-p-r06",
+            "title": "Provider Metadata",
+            "description": "Access the dataset landing page from the Earthdata website.",
+            "roles": [
+                "metadata"
+            ]
+        },
+        "metadata": {
+            "href": "https://cmr.earthdata.nasa.gov/search/concepts/C4155290799-GES_DISC.xml",
+            "type": "application/xml",
+            "title": "CMR XML metadata for C4155290799-GES_DISC",
+            "roles": [
+                "metadata"
+            ]
+        }
+    }
+}
